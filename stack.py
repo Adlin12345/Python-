@@ -289,3 +289,30 @@
 #     print("the given character is vowel")
 # else:
 #     print("the given character is consanants")
+
+#write a program to find the  random number using conditional statements
+
+# import random
+# number=random.randint(1,10)
+# guess=int(input("enter your guess:"))
+# if number==guess:
+#     print("you guess the right number")
+# elif number<=guess:
+#     print("your guess is too low")
+# else:
+#     print("your guess is too high")
+# print("Random number is:",number)
+
+#find the random number using random.seed()
+#random.seed() means if we give the random number it will give result like taking the lottery number but if you use the random.seed() it will give the fixed random number
+import random
+random.seed(15)
+number=random.randint(1,10)
+guess=int(input("enter your guess:"))
+if number==guess:
+    print("you guess the right number")
+elif number<=guess:
+    print("your guess is too low")
+else:
+    print("your guess is too high")
+print("Random number is:",number)
