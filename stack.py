@@ -1,5 +1,5 @@
 num1=2
-#num2=3
+num2=3
 #print("adiition:",num1+num2)
 #print("subtraction:",num1-num2)
 #print("multiplication:",num1*num2)
